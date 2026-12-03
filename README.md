@@ -15,7 +15,7 @@ This project gave me hands-on practice with writing Dockerfiles, container netwo
 - **VS Code**: Editor and integrated terminal
 - **Linux (Arch)**: The OS the containers ran on
 
-# Project Structure
+## Project Structure
 
 ```mermaid
 flowchart TD
