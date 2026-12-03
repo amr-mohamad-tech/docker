@@ -17,22 +17,14 @@ This project gave me hands-on practice with writing Dockerfiles, container netwo
 
 ## Project Structure
 
-```mermaid
-flowchart TD
-    root["flask-redis/"]
-    compose["docker-compose.yml<br/>runs the Flask and Redis containers together"]
-    flask["flask/"]
-    redis["redis/"]
-    fdocker["Dockerfile<br/>builds the Flask image"]
-    app["app.py<br/>the two routes and the Redis visit counter"]
-    req["requirements.txt<br/>Python packages (flask, redis)"]
-    rdocker["Dockerfile<br/>builds the Redis image"]
+<img width="2760" height="1640" alt="flask_redis_project_structure_dark" src="https://github.com/user-attachments/assets/d14d773d-68f0-4ca6-851a-846af2a83432" />
 
-    root --> compose
-    root --> flask
-    root --> redis
-    flask --> fdocker
-    flask --> app
-    flask --> req
-    redis --> rdocker
-```
+## How the app works
+
+- / shows a welcome message
+- /count adds 1 to the visit count in Redis and shows the new number
+- The counter uses Redis incr, which creates the key if it doesn't exist and is atomic, so simultaneous visits don't lose counts
+- The Flask Dockerfile installs the dependencies before copying the code, so Docker can cache that step and rebuilds are faster
+- Redis data is stored in a named volume (redis-data), so the count isn't lost when the containers are removed
+
+
