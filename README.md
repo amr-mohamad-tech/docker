@@ -17,7 +17,7 @@ This project gave me hands-on practice with writing Dockerfiles, container netwo
 
 ## Project Structure
 
-<img width="2760" height="1640" alt="flask_redis_project_structure_dark" src="https://github.com/user-attachments/assets/d14d773d-68f0-4ca6-851a-846af2a83432" />
+<img width="1360" height="680" alt="project-structure" src="https://github.com/user-attachments/assets/b4bdc9fa-f053-4fb8-b55d-24bbda5cde5d" />
 
 ## How the app works
 
