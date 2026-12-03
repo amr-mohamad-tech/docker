@@ -1,5 +1,4 @@
-aws/
-awscliv2.zip
-aws/
-awscliv2.zip
-hello_flask/
+__pycache__/
+*.pyc
+.env
+.venv/
