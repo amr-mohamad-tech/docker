@@ -17,6 +17,8 @@ This project gave me hands-on practice with writing Dockerfiles, container netwo
 
 ## Project Structure
 
+The project files are in the flask-redis folder. 
+
 <img width="1360" height="680" alt="project-structure" src="https://github.com/user-attachments/assets/b4bdc9fa-f053-4fb8-b55d-24bbda5cde5d" />
 
 ## How the app works
