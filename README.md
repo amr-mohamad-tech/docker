@@ -20,7 +20,7 @@ The project files are in the flask-redis folder.
 <img width="2720" height="1360" alt="project-structure" src="https://github.com/user-attachments/assets/24da777d-b889-4314-8804-a85fde93a543" />
 
 ## How the app works
-
+ `chmod 400 <name_of_pem_file>.pem`
 - / shows a welcome message
 - /count adds 1 to the visit count in Redis and shows the new number
 - Flask connects to Redis using the hostname redis, which matches the service name in docker-compose.yml
@@ -31,10 +31,38 @@ The project files are in the flask-redis folder.
 
 ## Building and Deploying the Containers
 
-- I went into the project folder
+- I went into the project folder:
 
   `cd flask-redis`
-- I checked the compose file for errors: docker compose config
-- I built the Flask image and started both containers in the background: docker compose up --build -d (The "--build" flag rebuilds the image, and the "-d" flag runs the containers in the background)
-- I confirmed both containers were running: docker compose ps
+  
+- I checked the compose file for errors:
+
+  `docker compose config`
+
+- I built the Flask image and started both containers in the background:
+
+   `docker compose up --build -d ` (The "--build" flag rebuilds the image, and the "-d" flag runs the containers in the background)
+
+  - I confirmed both containers were running:
+    
+   `docker compose ps`
+
+## Verifying the Application
+
+- I visited `http:/localhost:5001/` and saw the welcome message
+
+- I visited `http:/localhost:5001/count` and refreshed a few times to watch the number go up
+
+## Verifying Data Persistence:
+
+- I stopped and removed the containers:
+
+   `docker compose down`
+
+- I started them again:
+
+   `docker compose up -d`
+
+- The count carried on from where it left off, because the data lives in the `redis-data` volume and not inside the container
+
 
