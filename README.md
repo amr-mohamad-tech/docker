@@ -60,8 +60,8 @@ The project files are in the flask-redis folder.
 
 <img width="959" height="158" alt="image" src="https://github.com/user-attachments/assets/21c872fe-5279-4851-a5cb-2dbcb91074df" />
 
+<img width="949" height="155" alt="image" src="https://github.com/user-attachments/assets/e0fc7d53-e1a0-42ed-a51a-6998ee8c214e" />
 
-<img width="958" height="175" alt="image" src="https://github.com/user-attachments/assets/aa9f1a29-a2d3-4bae-be44-d9598ef110d0" />
 
 ## Verifying Data Persistence:
 
