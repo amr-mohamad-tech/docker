@@ -47,6 +47,9 @@ The project files are in the flask-redis folder.
     
    `docker compose ps`
 
+<img width="1232" height="113" alt="image" src="https://github.com/user-attachments/assets/62feb07a-e0e3-4208-9b62-ee7d51f05db2" />
+
+
 ## Verifying the Application
 
 - I visited `http:/localhost:5001/` and saw the welcome message
