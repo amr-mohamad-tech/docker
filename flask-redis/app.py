@@ -1,8 +1,9 @@
-
 from flask import Flask
 import redis
 
 app = Flask(__name__)
+
+# "redis" is the service name from docker-compose.yml, not localhost
 r = redis.Redis(host="redis", port=6379)
 
 
