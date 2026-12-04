@@ -77,4 +77,13 @@ The project files are in the flask-redis folder.
 
 <img width="940" height="156" alt="image" src="https://github.com/user-attachments/assets/1db7a071-35ed-41d2-bf8b-546f9b976a1b" />
 
+## Key Takeaways
 
+Through this project I gained practical experience in:
+
+- **Docker:** I built a Flask image from my own Dockerfile, with the layers ordered (dependencies first, code last) so rebuilds reuse the cache.
+- **Docker Compose:** I ran a multi-container setup from a single file, so one command builds and starts everything.
+- **Container Networking:** I used Compose's internal DNS so Flask reaches Redis by service name, with no hardcoded addresses.
+- **Redis:** I used it as a key-value store, with `INCR` making sure every visit is counted.
+- **Data Persistence:** I used a named volume so the count survives restarts.
+- **Python / Flask:** I built a small web app with two routes.
