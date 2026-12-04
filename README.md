@@ -58,7 +58,7 @@ The project files are in the flask-redis folder.
 
 - I visited `http:/localhost:5001/count` and refreshed a few times to watch the number go up
 
-<img width="958" height="681" alt="image" src="https://github.com/user-attachments/assets/d233573e-d144-47c3-a318-2342b1bede65" />
+<img width="956" height="204" alt="image" src="https://github.com/user-attachments/assets/2ebd8a93-113c-45b6-acdc-6857e5459f20" />
 
 <img width="960" height="322" alt="image" src="https://github.com/user-attachments/assets/ae4517f6-701a-47a8-a938-b94a75f0ceab" />
 
