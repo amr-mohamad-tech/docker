@@ -17,7 +17,7 @@ I built a small Flask web app that counts page visits using Redis as a key-value
 
 The project files are in the flask-redis folder. 
 
-<img width="1360" height="680" alt="project-structure" src="https://github.com/user-attachments/assets/b4bdc9fa-f053-4fb8-b55d-24bbda5cde5d" />
+<img width="2496" height="1216" alt="project-structure" src="https://github.com/user-attachments/assets/01233c43-eecc-475a-a7a4-8810b1104277" />
 
 ## How the app works
 
