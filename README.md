@@ -20,7 +20,7 @@ The project files are in the flask-redis folder.
 <img width="2720" height="1360" alt="project-structure" src="https://github.com/user-attachments/assets/24da777d-b889-4314-8804-a85fde93a543" />
 
 ## How the app works
- `chmod 400 <name_of_pem_file>.pem`
+
 - / shows a welcome message
 - /count adds 1 to the visit count in Redis and shows the new number
 - Flask connects to Redis using the hostname redis, which matches the service name in docker-compose.yml
