@@ -33,7 +33,7 @@ The project files are in the flask-redis folder.
 
 - I went into the project folder
 
- `cd flask-redis`
+  `cd flask-redis`
 - I checked the compose file for errors: docker compose config
 - I built the Flask image and started both containers in the background: docker compose up --build -d (The "--build" flag rebuilds the image, and the "-d" flag runs the containers in the background)
 - I confirmed both containers were running: docker compose ps
