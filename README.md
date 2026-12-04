@@ -2,9 +2,7 @@
 
 ## Project Summary 
 
-I built a small Flask web app that counts page visits using Redis as a key-value store. The Flask app and Redis each run in their own container, with their own Dockerfile, and I used Docker Compose to run both together.
-
-This project gave me hands-on practice with writing Dockerfiles, container networking, volumes for persistent data and running a multi-container app with Docker Compose.
+I built a small Flask web app that counts page visits using Redis as a key-value store. The Flask app and Redis each run in their own container, and I used Docker Compose to run both together. I built the Flask image from my Dockerfile, and Redis runs from the official redis:latest image.
 
 ## Technologies used 
 
@@ -28,5 +26,9 @@ The project files are in the flask-redis folder.
 - Flask connects to Redis using the hostname redis, which matches the service name in docker-compose.yml
 - The visit count is stored in Redis as a key-value pair: the key is "visits" and the value is the number of visits
 - Each time "/count" is visited, "r.incr("visits")" adds 1 to that value. If the key doesn't exist yet, Redis creates it at 0 first. The operation is atomic, so simultaneous visits don't lose counts
-- The Flask Dockerfile installs the dependencies before copying the code, so Docker can cache that step and rebuilds are faster
+- The Dockerfile uses python:3.12-slim and installs the dependencies before copying the code, so Docker can cache that step and rebuilds are faster
 - Redis data is stored in a named volume (redis-data), so the count isn't lost when the containers are removed
+
+## Building and Deploying the Containers
+
+
